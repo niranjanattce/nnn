@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flipkart Header Footer Clone</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* ================= COMMON ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f1f3f6;
+}
+
+/* ================= HEADER TOP ================= */
+
+.header-top{
+    background:#2874f0;
+    padding:10px 40px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+}
+
+/* LOGO */
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+    font-style:italic;
+}
+
+.logo span{
+    color:#ffe500;
+    font-size:14px;
+}
+
+/* SEARCH */
+
+.search-box{
+    flex:1;
+    display:flex;
+    max-width:600px;
+}
+
+.search-box input{
+    width:100%;
+    padding:10px;
+    border:none;
+    outline:none;
+}
+
+.search-box button{
+    width:50px;
+    border:none;
+    background:white;
+    cursor:pointer;
+    font-size:18px;
+    color:#2874f0;
+}
+
+/* NAVIGATION */
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:35px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.login-btn{
+    background:white;
+    color:#2874f0 !important;
+    padding:8px 35px;
+}
+
+/* ================= CATEGORY MENU ================= */
+
+.menu-bar{
+    background:white;
+    display:flex;
+    justify-content:center;
+    gap:55px;
+    padding:15px;
+    font-weight:bold;
+    box-shadow:0 1px 5px rgba(0,0,0,0.1);
+}
+
+.menu-bar a{
+    text-decoration:none;
+    color:black;
+    font-size:14px;
+}
+
+/* ================= CONTENT ================= */
+
+.content{
+    height:400px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:35px;
+    color:#555;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#172337;
+    color:white;
+    padding-top:40px;
+}
+
+/* TOP FOOTER */
+
+.footer-top{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    padding:0 40px 40px;
+    border-bottom:1px solid #454d5e;
+}
+
+.footer-column{
+    min-width:180px;
+    margin-bottom:25px;
+}
+
+.footer-column h4{
+    color:#878787;
+    margin-bottom:15px;
+    font-size:14px;
+}
+
+.footer-column a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+.footer-column p{
+    font-size:14px;
+    line-height:1.6;
+}
+
+/* BOTTOM FOOTER */
+
+.footer-bottom{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    padding:20px;
+    font-size:14px;
+}
+
+.footer-bottom div{
+    margin:10px;
+}
+
+/* ================= MEDIA QUERY ================= */
+
+@media(max-width:992px){
+
+    .header-top{
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .search-box{
+        max-width:100%;
+    }
+
+    .nav-links{
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:20px;
+    }
+
+    .menu-bar{
+        flex-wrap:wrap;
+        gap:20px;
+    }
+}
+
+@media(max-width:600px){
+
+    .header-top{
+        padding:15px;
+    }
+
+    .logo{
+        text-align:center;
+    }
+
+    .search-box input{
+        padding:8px;
+    }
+
+    .nav-links{
+        gap:15px;
+        font-size:14px;
+    }
+
+    .menu-bar{
+        font-size:12px;
+        padding:10px;
+    }
+
+    .footer-top{
+        flex-direction:column;
+    }
+
+    .footer-bottom{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <!-- TOP HEADER -->
+
+    <div class="header-top">
+
+        <div class="logo">
+            Flipkart <br>
+            <span>Explore Plus ✨</span>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search for products, brands and more">
+            <button>🔍</button>
+        </div>
+
+        <div class="nav-links">
+            <a href="#" class="login-btn">Login</a>
+            <a href="#">Become a Seller</a>
+            <a href="#">More ▼</a>
+            <a href="#">🛒 Cart</a>
+        </div>
+
+    </div>
+
+    <!-- CATEGORY MENU -->
+
+    <div class="menu-bar">
+        <a href="#">Electronics</a>
+        <a href="#">TVs & Appliances</a>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">Baby & Kids</a>
+        <a href="#">Home & Furniture</a>
+        <a href="#">Sports, Books & More</a>
+        <a href="#">Flights</a>
+        <a href="#">Offer Zone</a>
+    </div>
+
+</header>
+
+<!-- ================= CONTENT ================= -->
+
+<div class="content">
+    Flipkart Clone UI
+</div>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <!-- FOOTER TOP -->
+
+    <div class="footer-top">
+
+        <div class="footer-column">
+            <h4>ABOUT</h4>
+            <a href="#">Contact Us</a>
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Flipkart Stories</a>
+            <a href="#">Press</a>
+        </div>
+
+        <div class="footer-column">
+            <h4>GROUP COMPANIES</h4>
+            <a href="#">Myntra</a>
+            <a href="#">Cleartrip</a>
+            <a href="#">Shopsy</a>
+        </div>
+
+        <div class="footer-column">
+            <h4>HELP</h4>
+            <a href="#">Payments</a>
+            <a href="#">Shipping</a>
+            <a href="#">Cancellation & Returns</a>
+            <a href="#">FAQ</a>
+        </div>
+
+        <div class="footer-column">
+            <h4>CONSUMER POLICY</h4>
+            <a href="#">Cancellation & Returns</a>
+            <a href="#">Terms Of Use</a>
+            <a href="#">Security</a>
+            <a href="#">Privacy</a>
+        </div>
+
+        <div class="footer-column">
+            <h4>Mail Us:</h4>
+            <p>
+                Flipkart Internet Private Limited,<br>
+                Bengaluru, Karnataka, India
+            </p>
+        </div>
+
+    </div>
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <div>🛍 Become a Seller</div>
+        <div>📢 Advertise</div>
+        <div>🎁 Gift Cards</div>
+        <div>❓ Help Center</div>
+        <div>© 2007-2026 Flipkart.com</div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
